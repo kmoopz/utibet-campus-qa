@@ -109,7 +109,7 @@ class Settings:
     frontend_dist: str = str(PROJECT_ROOT / "frontend" / "dist")
 
     # Demo/course branding.
-    course_brand: str = "西藏大学 · 校园问答"
+    course_brand: str = "西藏大学校园问答"
     support_email: str = "xxzx@example.edu.cn"
     support_phone: str = "0891-0000000"
     business_date: str = ""
