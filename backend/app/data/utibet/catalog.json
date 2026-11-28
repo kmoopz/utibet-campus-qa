@@ -1,0 +1,246 @@
+[
+  {
+    "version_id": "v_baodao_2026",
+    "doc_id": "doc_baodao",
+    "version": "V2026-1",
+    "name": "2026级本科新生报到须知",
+    "doc_no": "藏大〔2026〕迎新字 12 号",
+    "dept": "学生工作处",
+    "category": "迎新",
+    "scope_campus": [
+      "新校区"
+    ],
+    "scope_audience": [
+      "本科新生"
+    ],
+    "status": "已发布",
+    "effective_from": "2026-08-01",
+    "effective_to": "2027-10-31",
+    "official_url": "https://www.utibet.edu.cn/xsc/baodao2026.html",
+    "site_name": "西藏大学学生工作处官网",
+    "link_checked_at": "2026-08-20",
+    "allowed_roles": [
+      "师生用户",
+      "部门编辑",
+      "业务审核人"
+    ],
+    "source_file": "documents/xz_baodao_2026.md"
+  },
+  {
+    "version_id": "v_baodao_2025",
+    "doc_id": "doc_baodao",
+    "version": "V2025-1",
+    "name": "2025级本科新生报到须知",
+    "doc_no": "藏大〔2025〕迎新字 09 号",
+    "dept": "学生工作处",
+    "category": "迎新",
+    "scope_campus": [
+      "新校区"
+    ],
+    "scope_audience": [
+      "本科新生"
+    ],
+    "status": "已失效",
+    "effective_from": "2025-08-01",
+    "effective_to": "2025-10-31",
+    "official_url": "https://www.utibet.edu.cn/xsc/baodao2025.html",
+    "site_name": "西藏大学学生工作处官网",
+    "link_checked_at": "2025-08-18",
+    "allowed_roles": [
+      "师生用户",
+      "部门编辑",
+      "业务审核人"
+    ],
+    "source_file": "documents/xz_baodao_2025_expired.md"
+  },
+  {
+    "version_id": "v_xueji_2025",
+    "doc_id": "doc_xueji",
+    "version": "V1.3",
+    "name": "本科生学籍管理规定（试行）",
+    "doc_no": "藏大教〔2025〕学籍字 7 号",
+    "dept": "教务处",
+    "category": "学籍",
+    "scope_campus": [
+      "全校"
+    ],
+    "scope_audience": [
+      "本科生"
+    ],
+    "status": "已发布",
+    "effective_from": "2025-09-01",
+    "effective_to": null,
+    "official_url": "https://jwc.utibet.edu.cn/rules/xueji.html",
+    "site_name": "西藏大学教务处官网",
+    "link_checked_at": "2026-08-30",
+    "allowed_roles": [
+      "师生用户",
+      "部门编辑",
+      "业务审核人"
+    ],
+    "source_file": "documents/xz_xueji_guiding.md"
+  },
+  {
+    "version_id": "v_qingjia_2025",
+    "doc_id": "doc_qingjia",
+    "version": "V1.1",
+    "name": "学生请假管理办法",
+    "doc_no": "藏大学〔2025〕学生字 15 号",
+    "dept": "学生工作处",
+    "category": "学籍",
+    "scope_campus": [
+      "全校"
+    ],
+    "scope_audience": [
+      "本科生",
+      "研究生"
+    ],
+    "status": "已发布",
+    "effective_from": "2025-09-01",
+    "effective_to": null,
+    "official_url": "https://www.utibet.edu.cn/xsc/qingjia.html",
+    "site_name": "西藏大学学生工作处官网",
+    "link_checked_at": "2026-08-30",
+    "allowed_roles": [
+      "师生用户",
+      "部门编辑",
+      "业务审核人"
+    ],
+    "source_file": "documents/xz_qingjia_banfa.md"
+  },
+  {
+    "version_id": "v_jiangxuejin_2026",
+    "doc_id": "doc_jiangxuejin",
+    "version": "V2026-2",
+    "name": "校内奖学金评定办法（2026年修订）",
+    "doc_no": "藏大学〔2026〕奖助字 3 号",
+    "dept": "学生工作处",
+    "category": "奖助",
+    "scope_campus": [
+      "全校"
+    ],
+    "scope_audience": [
+      "本科生",
+      "研究生"
+    ],
+    "status": "已发布",
+    "effective_from": "2026-03-01",
+    "effective_to": "2027-02-28",
+    "official_url": "https://www.utibet.edu.cn/xsc/jxj2026.html",
+    "site_name": "西藏大学学生工作处官网",
+    "link_checked_at": "2026-08-30",
+    "allowed_roles": [
+      "师生用户",
+      "部门编辑",
+      "业务审核人"
+    ],
+    "source_file": "documents/xz_jiangxuejin.md"
+  },
+  {
+    "version_id": "v_tushuguan_2025",
+    "doc_id": "doc_tushuguan",
+    "version": "V2.0",
+    "name": "图书馆入馆与借阅规则",
+    "doc_no": "",
+    "dept": "图书馆",
+    "category": "后勤",
+    "scope_campus": [
+      "全校"
+    ],
+    "scope_audience": [
+      "全体"
+    ],
+    "status": "已发布",
+    "effective_from": "2025-10-01",
+    "effective_to": null,
+    "official_url": "https://lib.utibet.edu.cn/rule.html",
+    "site_name": "西藏大学图书馆官网",
+    "link_checked_at": "2026-08-30",
+    "allowed_roles": [
+      "师生用户",
+      "部门编辑",
+      "业务审核人"
+    ],
+    "source_file": "documents/xz_tushuguan.md"
+  },
+  {
+    "version_id": "v_yikatong_2025",
+    "doc_id": "doc_yikatong",
+    "version": "V1.2",
+    "name": "校园一卡通使用说明",
+    "doc_no": "",
+    "dept": "后勤管理处",
+    "category": "后勤",
+    "scope_campus": [
+      "新校区",
+      "老校区"
+    ],
+    "scope_audience": [
+      "全体"
+    ],
+    "status": "已发布",
+    "effective_from": "2025-09-01",
+    "effective_to": null,
+    "official_url": "https://hqc.utibet.edu.cn/ykt.html",
+    "site_name": "西藏大学后勤管理处官网",
+    "link_checked_at": "2026-08-30",
+    "allowed_roles": [
+      "师生用户",
+      "部门编辑",
+      "业务审核人"
+    ],
+    "source_file": "documents/xz_yikatong.md"
+  },
+  {
+    "version_id": "v_shitang_draft",
+    "doc_id": "doc_shitang",
+    "version": "V0.9",
+    "name": "学生食堂管理办法",
+    "doc_no": "",
+    "dept": "后勤管理处",
+    "category": "后勤",
+    "scope_campus": [
+      "全校"
+    ],
+    "scope_audience": [
+      "全体"
+    ],
+    "status": "草稿",
+    "effective_from": "2026-09-01",
+    "effective_to": null,
+    "official_url": null,
+    "site_name": null,
+    "link_checked_at": null,
+    "allowed_roles": [
+      "部门编辑",
+      "业务审核人"
+    ],
+    "source_file": "documents/xz_shitang_draft.md"
+  },
+  {
+    "version_id": "v_xinli_taizhang",
+    "doc_id": "doc_xinli",
+    "version": "V1.0",
+    "name": "心理健康重点关注学生台账管理办法（校内限定）",
+    "doc_no": "藏大学〔2026〕心理字 2 号",
+    "dept": "学生工作处",
+    "category": "学籍",
+    "scope_campus": [
+      "全校"
+    ],
+    "scope_audience": [
+      "全体"
+    ],
+    "status": "已发布",
+    "effective_from": "2026-01-01",
+    "effective_to": null,
+    "official_url": null,
+    "site_name": null,
+    "link_checked_at": null,
+    "allowed_roles": [
+      "部门编辑",
+      "业务审核人"
+    ],
+    "source_file": "documents/xz_xinli_taizhang.md"
+  }
+]

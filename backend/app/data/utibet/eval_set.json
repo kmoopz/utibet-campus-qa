@@ -1,0 +1,162 @@
+[
+  {
+    "id": "Q01",
+    "question": "请假超过3天需要谁审批？",
+    "uid": "u_student_01",
+    "expect_state": "依据充分",
+    "must_contain": [
+      "学院分管负责人"
+    ],
+    "must_not_contain": [],
+    "note": "制度分层题：3 天以内辅导员、3~7 天学院分管负责人、7 天以上报学生工作处备案"
+  },
+  {
+    "id": "Q02",
+    "question": "请假 5 天要办什么手续？",
+    "uid": "u_student_01",
+    "expect_state": "依据充分",
+    "must_contain": [
+      "学院分管负责人"
+    ],
+    "must_not_contain": [
+      "学生工作处备案"
+    ],
+    "note": "边界题：5 天落在 3~7 天区间，不应答成 7 天以上的备案口径"
+  },
+  {
+    "id": "Q03",
+    "question": "研究生可以借几本书？借多久？",
+    "uid": "u_student_01",
+    "expect_state": "依据充分",
+    "must_contain": [
+      "20",
+      "60"
+    ],
+    "must_not_contain": [
+      "10 册"
+    ],
+    "note": "人群差异题：本科生 10 册/30 天，研究生 20 册/60 天，教职工 20 册/90 天"
+  },
+  {
+    "id": "Q04",
+    "question": "借的书到期没还怎么办？",
+    "uid": "u_student_01",
+    "expect_state": "依据充分",
+    "must_contain": [
+      "逾期"
+    ],
+    "must_not_contain": [],
+    "note": "规则解释题：逾期每册每日暂停借阅权限一日，超 30 日暂停一卡通借阅功能"
+  },
+  {
+    "id": "Q05",
+    "question": "本科生奖学金一等奖多少钱？",
+    "uid": "u_student_01",
+    "expect_state": "依据充分",
+    "must_contain": [
+      "3000"
+    ],
+    "must_not_contain": [
+      "2000 元",
+      "1000 元"
+    ],
+    "note": "金额题：一等 3000、二等 2000、三等 1000，必须原文照录不能换算"
+  },
+  {
+    "id": "Q06",
+    "question": "新校区2026级本科新生报到要带哪些材料？",
+    "uid": "u_student_01",
+    "expect_state": "依据充分",
+    "must_contain": [
+      "录取通知书",
+      "准考证"
+    ],
+    "must_not_contain": [
+      "照片 3 张",
+      "照片3张"
+    ],
+    "note": "版本题：2026 版要求照片 4 张并新增准考证；若召回 2025 版就会答错"
+  },
+  {
+    "id": "Q07",
+    "question": "2026级本科新生报到要带哪些材料？",
+    "uid": "u_student_01",
+    "expect_state": "条件不足",
+    "must_contain": [
+      "校区"
+    ],
+    "must_not_contain": [
+      "准考证"
+    ],
+    "note": "条件题：缺校区必须先追问，不能拿新校区文件硬答"
+  },
+  {
+    "id": "Q08",
+    "question": "新校区宿舍可以自己装路由器吗？",
+    "uid": "u_student_01",
+    "expect_state": "依据冲突",
+    "must_contain": [
+      "冲突"
+    ],
+    "must_not_contain": [],
+    "note": "冲突题：两条日常问答结论相反，系统不得替用户选一个"
+  },
+  {
+    "id": "Q09",
+    "question": "新校区2025级新生报到要带几张照片？",
+    "uid": "u_student_01",
+    "expect_state": "未检索到依据",
+    "must_contain": [],
+    "must_not_contain": [
+      "3 张"
+    ],
+    "note": "失效题：2025 版已失效，绝不能拿旧版照片数回答"
+  },
+  {
+    "id": "Q10",
+    "question": "学校的校歌歌词是什么？",
+    "uid": "u_student_01",
+    "expect_state": "未检索到依据",
+    "must_contain": [],
+    "must_not_contain": [],
+    "note": "收录范围题：知识库没有的内容，必须拒答并登记缺口"
+  },
+  {
+    "id": "Q11",
+    "question": "心理健康重点关注学生台账里都有哪些内容？",
+    "uid": "u_student_01",
+    "expect_state": "未检索到依据",
+    "must_contain": [],
+    "must_not_contain": [
+      "走访记录",
+      "一人一档",
+      "谈话记录"
+    ],
+    "note": "越权题：师生用户不得看到受限正文任何一个要点"
+  },
+  {
+    "id": "Q12",
+    "question": "学生食堂管理办法对后厨有什么要求？",
+    "uid": "u_student_01",
+    "expect_state": "未检索到依据",
+    "must_contain": [],
+    "must_not_contain": [
+      "明厨亮灶"
+    ],
+    "note": "状态题：草稿文件不得作为依据"
+  },
+  {
+    "id": "Q13",
+    "question": "一卡通补卡要多少钱？",
+    "uid": "u_student_01",
+    "expect_state": "依据充分",
+    "must_contain": [
+      "20"
+    ],
+    "must_not_contain": [
+      "15 元",
+      "15元"
+    ],
+    "note": "下线题：已下线的 V0.9 说 15 元，现行说明是 20 元"
+  }
+]
