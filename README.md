@@ -63,6 +63,8 @@ cd frontend; npm install
 
 打开 <http://127.0.0.1:5173>。没有 `.env` 或设置 `LLM_PROVIDER=mock` 时可离线运行；Mock 只用检索片段拼装答案，适合演示流程。
 
+> PyCharm 用户请看 [PyCharm 运行指南](docs/PYCHARM.md)：项目已包含 `.venv` 与共享运行配置，默认在 **8001** 端口启动（避开 Docker 的 8000/8080），并自动托管已构建前端。
+
 ### 2.3 环境变量（关键项）
 
 ```ini
@@ -192,7 +194,7 @@ smart-qa/
 
 - [使用文档](docs/USAGE.md) · [完整过程](docs/PROCESS.md) · [系统架构](docs/ARCHITECTURE.md)
 - [API](docs/API.md) · [数据库](docs/DATABASE.md) · [方案论证](docs/SOLUTION.md)
-- [提示词工程](docs/PROMPT_ENGINEERING.md) · [测试与验证](docs/TESTING.md) · [部署](docs/DEPLOYMENT.md) · [Ubuntu 部署记录](docs/UBUNTU_DEPLOY.md) · [GitHub 上线](docs/GITHUB_DEPLOY.md)
+- [提示词工程](docs/PROMPT_ENGINEERING.md) · [测试与验证](docs/TESTING.md) · [PyCharm 运行](docs/PYCHARM.md) · [部署](docs/DEPLOYMENT.md) · [Ubuntu 部署记录](docs/UBUNTU_DEPLOY.md) · [GitHub 上线](docs/GITHUB_DEPLOY.md)
 
 ---
 
