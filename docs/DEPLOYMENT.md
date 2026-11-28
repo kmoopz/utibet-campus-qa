@@ -5,6 +5,7 @@
 | 场景 | 方案 |
 |---|---|
 | 校内服务器 / 单机演示 | `docker compose up -d --build`：Nginx + FastAPI + MySQL |
+| 已完成的 Ubuntu VM | <http://192.168.235.100:8080>，见 [Ubuntu 部署记录](UBUNTU_DEPLOY.md) |
 | 云平台（Render/Railway/Fly.io） | `Dockerfile.app` 单容器 + 外部托管 MySQL |
 | 本地开发 | SQLite + Vite；Mock 或真实 Qwen |
 | GitHub | 代码托管 + CI；不直接运行后端（Pages 不支持 Python/MySQL） |

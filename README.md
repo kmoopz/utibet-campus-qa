@@ -4,7 +4,8 @@
 回答不只“能聊”，还要能说明**依据哪一条、哪个版本、为什么当前用户可见**；条件不足、依据冲突或没有可靠资料时会明确停下，而不是编造。
 
 - GitHub：<https://github.com/kmoopz/utibet-campus-qa>
-- 本地已部署：<http://127.0.0.1:8080>
+- 本地 Docker：<http://127.0.0.1:8080>
+- Ubuntu 服务器：<http://192.168.235.100:8080>（Docker CE 28.1.1 + Compose v2.35.1）
 - [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/kmoopz/utibet-campus-qa)
 
 > 知识库中的制度文件是**示例数据**（文件内也标注“不代表学校实际规定”），用于演示版本、权限、冲突与引用溯源。上线前必须替换为学校正式发布、经业务部门审核的文件。
@@ -191,7 +192,7 @@ smart-qa/
 
 - [使用文档](docs/USAGE.md) · [完整过程](docs/PROCESS.md) · [系统架构](docs/ARCHITECTURE.md)
 - [API](docs/API.md) · [数据库](docs/DATABASE.md) · [方案论证](docs/SOLUTION.md)
-- [提示词工程](docs/PROMPT_ENGINEERING.md) · [测试与验证](docs/TESTING.md) · [部署](docs/DEPLOYMENT.md) · [GitHub 上线](docs/GITHUB_DEPLOY.md)
+- [提示词工程](docs/PROMPT_ENGINEERING.md) · [测试与验证](docs/TESTING.md) · [部署](docs/DEPLOYMENT.md) · [Ubuntu 部署记录](docs/UBUNTU_DEPLOY.md) · [GitHub 上线](docs/GITHUB_DEPLOY.md)
 
 ---
 
