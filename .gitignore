@@ -21,4 +21,6 @@ pytest-cache-files-*/
 data/pytest/
 .coverage
 .venv/
+.idea/
+pyproject.toml
 *.log
