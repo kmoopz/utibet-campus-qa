@@ -3,6 +3,10 @@
 面向高校制度/业务问答的**可信 RAG Agent**：FastAPI + Vue 3 + MySQL + LangGraph + LangChain Prompt Engineering。  
 回答不只“能聊”，还要能说明**依据哪一条、哪个版本、为什么当前用户可见**；条件不足、依据冲突或没有可靠资料时会明确停下，而不是编造。
 
+- GitHub：<https://github.com/kmoopz/utibet-campus-qa>
+- 本地已部署：<http://127.0.0.1:8080>
+- [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/kmoopz/utibet-campus-qa)
+
 > 知识库中的制度文件是**示例数据**（文件内也标注“不代表学校实际规定”），用于演示版本、权限、冲突与引用溯源。上线前必须替换为学校正式发布、经业务部门审核的文件。
 
 ![校园问答首页](docs/campus-home-1440.png)
