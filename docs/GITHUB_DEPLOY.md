@@ -140,13 +140,26 @@ Render 默认在 `main` 更新时自动部署（`render.yaml` 的 `autoDeploy: t
 
 当前前端使用相对 `/api`，单容器/Render 同源部署最稳；Pages 方案需要额外改造，不建议作为正式上线路径。
 
-## 9. 我可以代做的部分
+## 9. 当前仓库状态
 
-当前环境：
+已完成：
 
-- 没有 `gh` CLI，也没有 GitHub 登录态/PAT；
-- 可以完成本地初始化、提交、CI/部署文件、推送命令与排障；
-- 如需我直接推送，请提供**仓库地址**，并在本机用 Git Credential Manager/SSH 完成一次认证（不要把 PAT 发到对话里）。
+- GitHub 仓库：<https://github.com/kmoopz/utibet-campus-qa>
+- 默认分支 `main`，本地首次提交已推送；
+- `.github/workflows/ci.yml` 已启用；
+- `render.yaml` / `railway.toml` / `Dockerfile.app` 已提交。
+
+尚未完成（需要你的云平台账号）：
+
+- Render/Railway 创建服务并绑定外部 MySQL；
+- 填入 `DATABASE_URL`、`LLM_API_KEY`、`ADMIN_TOKEN`；
+- 绑定域名/HTTPS。
+
+一键入口（登录 Render 后按提示填写环境变量）：
+
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/kmoopz/utibet-campus-qa)
+
+若需要我继续完成 Render 上线，请在本机登录 Render 或提供 Render API Key；不要直接把长期 Token 贴在公开对话中。
 
 命令参考：
 
@@ -154,3 +167,4 @@ Render 默认在 `main` 更新时自动部署（`render.yaml` 的 `autoDeploy: t
 git remote -v
 git push -u origin main
 ```
+
